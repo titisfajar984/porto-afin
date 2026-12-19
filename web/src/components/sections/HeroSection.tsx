@@ -147,12 +147,12 @@ export function HeroSection({ lang }: HeroSectionProps) {
         <div className="relative mt-6 flex flex-1 items-start justify-center">
           <ParallaxCard
             maxTilt={5}
-            className="group relative flex w-full flex-col items-center justify-start overflow-visible"
+            className="group relative flex flex-col items-center justify-start overflow-visible"
           >
             {/* Subtle Architectural Arch Backdrop */}
             <div
               aria-hidden="true"
-              className="absolute top-0 bottom-0 w-[72%] max-w-[360px] rounded-t-[200px] border border-b-0 border-[var(--border-wireframe)] bg-gradient-to-b from-[var(--bg-card)]/85 to-transparent shadow-inner"
+              className="absolute top-0 bottom-0 w-[300px] sm:w-[340px] rounded-t-[200px] border border-b-0 border-[var(--border-wireframe)] bg-gradient-to-b from-[var(--bg-card)]/85 to-transparent shadow-inner"
             />
 
             {/* Half-Body Cutout Portrait (Top of Head Aligned with Left Bold Headline) */}
@@ -164,65 +164,62 @@ export function HeroSection({ lang }: HeroSectionProps) {
               transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
               className="pointer-events-none relative z-10 h-[440px] w-auto object-contain object-top drop-shadow-[0_24px_34px_rgba(15,23,42,0.28)] transition-transform duration-300 group-hover:scale-[1.02] sm:h-[550px] lg:h-[630px]"
             />
-
-            {/* Floating Parallax Card 1 (Far Left of Head/Shoulder, Zero Face Overlap) */}
-            <motion.div
-              initial={{ opacity: 0, x: -16 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.5, delay: 0.25 }}
-              style={{ transform: 'translateZ(36px)' }}
-              className="ios-glass absolute top-12 left-0 z-20 max-w-[170px] rounded-2xl p-2.5 shadow-lg sm:-left-2 lg:-left-4"
-            >
-              <div className="flex items-center gap-2.5">
-                <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#EC4899]/15 text-[#EC4899]">
-                  <Microscope className="h-4 w-4" aria-hidden="true" />
-                </span>
-                <div>
-                  <p className="text-[11px] font-bold text-[var(--text-primary)]">
-                    {lang === 'id' ? 'Skripsi & 16S rRNA NGS' : 'Thesis & 16S rRNA NGS'}
-                  </p>
-                  <p className="text-[10px] text-[var(--text-secondary)]">
-                    {lang === 'id' ? '120 Tanaman Wijen · Scopus' : '120 Sesame Plants · Scopus'}
-                  </p>
-                </div>
-              </div>
-            </motion.div>
-
-            {/* Floating Parallax Card 2 (Bottom-Right) */}
-            <motion.div
-              initial={{ opacity: 0, x: 16 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.5, delay: 0.35 }}
-              style={{ transform: 'translateZ(44px)' }}
-              className="absolute right-0 bottom-6 z-20 max-w-[205px] rounded-2xl border border-slate-900/10 bg-[var(--accent-lime)] p-3 text-[#0F172A] shadow-lg sm:-right-4"
-            >
-              <div className="flex items-center gap-2.5">
-                <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#0F172A] text-[var(--accent-lime)]">
-                  <Dna className="h-4 w-4" aria-hidden="true" />
-                </span>
-                <div>
-                  <p className="text-[11px] font-bold">
-                    {lang === 'id' ? '4x Asisten Lab UNAIR' : '4x UNAIR Lab Assistant'}
-                  </p>
-                  <p className="text-[10px] font-medium text-slate-800">
-                    {lang === 'id' ? 'Molekuler, Hayati & Botani' : 'Molecular, Flora & Fauna'}
-                  </p>
-                </div>
-              </div>
-            </motion.div>
-
-            {/* Floating Badge 3 (Bottom-Left, Clear of Right Card) */}
-            <motion.div
-              initial={{ opacity: 0, y: 12 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: 0.45 }}
-              style={{ transform: 'translateZ(28px)' }}
-              className="ios-glass absolute bottom-20 left-0 z-20 hidden items-center gap-1.5 rounded-full px-3 py-1.5 text-[11px] font-semibold text-[var(--text-primary)] shadow-md sm:inline-flex"
-            >
-              <CheckCircle2 className="h-3.5 w-3.5 text-[var(--accent-green)]" aria-hidden="true" />
-              <span>{lang === 'id' ? 'Lab & Lapangan' : 'Lab & Field Ready'}</span>
-            </motion.div>
           </ParallaxCard>
+
+          {/* Floating Glass Card 1 (Pinned to Far Left Edge of Column, Zero Face Overlap) */}
+          <motion.div
+            initial={{ opacity: 0, x: -16 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.5, delay: 0.25 }}
+            className="ios-glass absolute top-6 left-0 z-20 max-w-[165px] rounded-2xl p-2.5 shadow-lg sm:max-w-[175px]"
+          >
+            <div className="flex items-center gap-2">
+              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#EC4899]/15 text-[#EC4899]">
+                <Microscope className="h-3.5 w-3.5" aria-hidden="true" />
+              </span>
+              <div>
+                <p className="text-[11px] font-bold leading-tight text-[var(--text-primary)]">
+                  {lang === 'id' ? 'Skripsi & 16S rRNA NGS' : 'Thesis & 16S rRNA NGS'}
+                </p>
+                <p className="mt-0.5 text-[10px] leading-tight text-[var(--text-secondary)]">
+                  {lang === 'id' ? '120 Tanaman Wijen · Scopus' : '120 Sesame Plants · Scopus'}
+                </p>
+              </div>
+            </div>
+          </motion.div>
+
+          {/* Floating Card 2 (Pinned to Far Bottom-Right Edge of Column) */}
+          <motion.div
+            initial={{ opacity: 0, x: 16 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.5, delay: 0.35 }}
+            className="absolute right-0 bottom-6 z-20 max-w-[195px] rounded-2xl border border-slate-900/10 bg-[var(--accent-lime)] p-2.5 text-[#0F172A] shadow-lg sm:max-w-[205px] sm:p-3"
+          >
+            <div className="flex items-center gap-2">
+              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#0F172A] text-[var(--accent-lime)]">
+                <Dna className="h-3.5 w-3.5" aria-hidden="true" />
+              </span>
+              <div>
+                <p className="text-[11px] font-bold leading-tight">
+                  {lang === 'id' ? '4x Asisten Lab UNAIR' : '4x UNAIR Lab Assistant'}
+                </p>
+                <p className="mt-0.5 text-[10px] font-medium leading-tight text-slate-800">
+                  {lang === 'id' ? 'Molekuler, Hayati & Botani' : 'Molecular, Flora & Fauna'}
+                </p>
+              </div>
+            </div>
+          </motion.div>
+
+          {/* Floating Badge 3 (Pinned to Far Bottom-Left Edge of Column) */}
+          <motion.div
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.45 }}
+            className="ios-glass absolute bottom-8 left-0 z-20 hidden items-center gap-1.5 rounded-full px-3 py-1.5 text-[11px] font-semibold text-[var(--text-primary)] shadow-md sm:inline-flex"
+          >
+            <CheckCircle2 className="h-3.5 w-3.5 text-[var(--accent-green)]" aria-hidden="true" />
+            <span>{lang === 'id' ? 'Lab & Lapangan' : 'Lab & Field Ready'}</span>
+          </motion.div>
         </div>
       </div>
     </section>
