@@ -143,35 +143,35 @@ export function HeroSection({ lang }: HeroSectionProps) {
           </span>
         </div>
 
-        {/* Center Stage: Half-Body Transparent Portrait Aligned with Bold Headline */}
-        <div className="relative mt-6 flex flex-1 items-end justify-center">
+        {/* Center Stage: Half-Body Transparent Portrait Aligned Exact with Bold Headline */}
+        <div className="relative mt-6 flex flex-1 items-start justify-center">
           <ParallaxCard
             maxTilt={5}
-            className="group relative flex w-full max-w-[480px] flex-col items-center justify-end overflow-visible"
+            className="group relative flex w-full flex-col items-center justify-start overflow-visible"
           >
             {/* Subtle Architectural Arch Backdrop */}
             <div
               aria-hidden="true"
-              className="absolute bottom-0 h-[94%] w-[82%] rounded-t-[200px] border border-b-0 border-[var(--border-wireframe)] bg-gradient-to-b from-[var(--bg-card)]/85 to-transparent shadow-inner"
+              className="absolute top-0 bottom-0 w-[72%] max-w-[360px] rounded-t-[200px] border border-b-0 border-[var(--border-wireframe)] bg-gradient-to-b from-[var(--bg-card)]/85 to-transparent shadow-inner"
             />
 
-            {/* Half-Body Cutout Portrait (Head Aligned with Left Bold Headline) */}
+            {/* Half-Body Cutout Portrait (Top of Head Aligned with Left Bold Headline) */}
             <motion.img
               src={PROFILE.portraitMain}
               alt="Muhammad Afin, S.Si"
-              initial={{ opacity: 0, y: 18, scale: 0.96 }}
+              initial={{ opacity: 0, y: 14, scale: 0.97 }}
               animate={{ opacity: 1, y: 0, scale: 1 }}
               transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
-              className="pointer-events-none relative z-10 h-[420px] w-auto object-contain object-bottom drop-shadow-[0_24px_34px_rgba(15,23,42,0.28)] transition-transform duration-300 group-hover:scale-[1.03] sm:h-[520px] lg:h-[580px]"
+              className="pointer-events-none relative z-10 h-[440px] w-auto object-contain object-top drop-shadow-[0_24px_34px_rgba(15,23,42,0.28)] transition-transform duration-300 group-hover:scale-[1.02] sm:h-[550px] lg:h-[630px]"
             />
 
-            {/* Floating Parallax Card 1 (Top-Left, Clear of Face) */}
+            {/* Floating Parallax Card 1 (Far Left of Head/Shoulder, Zero Face Overlap) */}
             <motion.div
               initial={{ opacity: 0, x: -16 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.5, delay: 0.25 }}
               style={{ transform: 'translateZ(36px)' }}
-              className="ios-glass absolute top-10 left-0 z-20 max-w-[185px] rounded-2xl p-3 shadow-lg sm:-left-4"
+              className="ios-glass absolute top-12 left-0 z-20 max-w-[170px] rounded-2xl p-2.5 shadow-lg sm:-left-2 lg:-left-4"
             >
               <div className="flex items-center gap-2.5">
                 <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#EC4899]/15 text-[#EC4899]">
