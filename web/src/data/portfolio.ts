@@ -81,7 +81,7 @@ export const PROFILE = {
   instagramUrl: 'https://www.instagram.com/mhmd.afin',
   instagramHandle: '@mhmd.afin',
   avatar: '/images/portrait/avatar-headshot.webp',
-  portraitMain: '/images/portrait/p2_cutout.webp',
+  portraitMain: '/images/portrait/hero-halfbody.webp',
   portraitAlt: '/images/portrait/p1_img1_1802x2400.webp',
   unairLogo: '/images/projects/p3_img3_1684x1684.webp',
   cvIdUrl: '/docs/CV-Muhammad-Afin-ID.pdf',
