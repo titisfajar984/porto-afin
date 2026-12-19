@@ -166,12 +166,12 @@ export function HeroSection({ lang }: HeroSectionProps) {
             />
           </ParallaxCard>
 
-          {/* Floating Glass Card 1 (Pinned to Far Left Edge of Column, Zero Face Overlap) */}
+          {/* Floating Glass Card 1 (Bottom-Left Corner Above Lab & Lapangan, Zero Face Overlap) */}
           <motion.div
             initial={{ opacity: 0, x: -16 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.5, delay: 0.25 }}
-            className="ios-glass absolute top-6 left-0 z-20 max-w-[165px] rounded-2xl p-2.5 shadow-lg sm:max-w-[175px]"
+            className="ios-glass absolute bottom-20 left-0 z-20 max-w-[175px] rounded-2xl p-2.5 shadow-lg sm:max-w-[185px]"
           >
             <div className="flex items-center gap-2">
               <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-[#EC4899]/15 text-[#EC4899]">
