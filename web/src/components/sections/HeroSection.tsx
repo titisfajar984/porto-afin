@@ -119,7 +119,7 @@ export function HeroSection({ lang }: HeroSectionProps) {
       </div>
 
       {/* Right Column: Clean Modern Half-Body Transparent Portrait Stage */}
-      <div className="relative flex min-h-[460px] flex-col justify-between overflow-hidden bg-[var(--bg-subtle)] px-5 pt-5 pb-0 sm:min-h-[560px] sm:px-8 sm:pt-7 lg:col-span-6">
+      <div className="relative flex flex-col justify-between overflow-hidden bg-[var(--bg-subtle)] px-5 pt-5 pb-0 sm:px-8 sm:pt-8 lg:col-span-6 lg:px-12 lg:pt-12">
         {/* Background Wireframe Dots + Ambient Glow */}
         <div
           aria-hidden="true"
@@ -143,8 +143,8 @@ export function HeroSection({ lang }: HeroSectionProps) {
           </span>
         </div>
 
-        {/* Center Stage: Half-Body Transparent Portrait + Parallax Floating Cards */}
-        <div className="relative mt-2 flex flex-1 items-end justify-center">
+        {/* Center Stage: Half-Body Transparent Portrait Aligned with Bold Headline */}
+        <div className="relative mt-6 flex flex-1 items-end justify-center">
           <ParallaxCard
             maxTilt={5}
             className="group relative flex w-full max-w-[480px] flex-col items-center justify-end overflow-visible"
@@ -152,17 +152,17 @@ export function HeroSection({ lang }: HeroSectionProps) {
             {/* Subtle Architectural Arch Backdrop */}
             <div
               aria-hidden="true"
-              className="absolute bottom-0 h-[92%] w-[86%] rounded-t-[200px] border border-b-0 border-[var(--border-wireframe)] bg-gradient-to-b from-[var(--bg-card)]/85 to-transparent shadow-inner"
+              className="absolute bottom-0 h-[94%] w-[82%] rounded-t-[200px] border border-b-0 border-[var(--border-wireframe)] bg-gradient-to-b from-[var(--bg-card)]/85 to-transparent shadow-inner"
             />
 
-            {/* Half-Body Cutout Portrait (Larger & Aligned Higher) */}
+            {/* Half-Body Cutout Portrait (Head Aligned with Left Bold Headline) */}
             <motion.img
               src={PROFILE.portraitMain}
               alt="Muhammad Afin, S.Si"
-              initial={{ opacity: 0, y: 20, scale: 0.96 }}
+              initial={{ opacity: 0, y: 18, scale: 0.96 }}
               animate={{ opacity: 1, y: 0, scale: 1 }}
               transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
-              className="pointer-events-none relative z-10 h-[400px] w-auto object-contain object-bottom drop-shadow-[0_24px_34px_rgba(15,23,42,0.28)] transition-transform duration-300 group-hover:scale-[1.03] sm:h-[500px] lg:h-[540px]"
+              className="pointer-events-none relative z-10 h-[420px] w-auto object-contain object-bottom drop-shadow-[0_24px_34px_rgba(15,23,42,0.28)] transition-transform duration-300 group-hover:scale-[1.03] sm:h-[520px] lg:h-[580px]"
             />
 
             {/* Floating Parallax Card 1 (Top-Left, Clear of Face) */}
@@ -171,7 +171,7 @@ export function HeroSection({ lang }: HeroSectionProps) {
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.5, delay: 0.25 }}
               style={{ transform: 'translateZ(36px)' }}
-              className="ios-glass absolute top-6 left-0 z-20 max-w-[190px] rounded-2xl p-3 shadow-lg sm:-left-2"
+              className="ios-glass absolute top-10 left-0 z-20 max-w-[185px] rounded-2xl p-3 shadow-lg sm:-left-4"
             >
               <div className="flex items-center gap-2.5">
                 <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#EC4899]/15 text-[#EC4899]">
